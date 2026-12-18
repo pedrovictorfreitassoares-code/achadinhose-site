@@ -1,54 +1,176 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Achadinhose — Achados que valem a pena</title><meta name="description" content="Achadinhos de casa, moda Shein, e-books e sistemas. Toque e compre direto.">
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achadinhose — Achados que valem a pena | Casa, Moda e Ofertas</title>
+<meta name="description" content="Achadinhos de casa Shopee, conjuntos Shein, e-books e sistemas. Toque no produto e compre direto, sem copiar link. Preço pode mudar na loja.">
+<link rel="canonical" href="https://pedrovictorfreitassoares-code.github.io/achadinhose-site/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website"><meta property="og:title" content="Achadinhose — Achados que valem a pena">
+<meta property="og:description" content="Casa, moda, e-books e sistemas com clique direto.">
+<meta property="og:url" content="https://pedrovictorfreitassoares-code.github.io/achadinhose-site/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1200&q=80&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Achadinhose","url":"https://pedrovictorfreitassoares-code.github.io/achadinhose-site/"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#fff7ed;color:#1c1917}
-.hero{background:linear-gradient(135deg,#ff5a00,#ff8a00 55%,#ffb300);color:#fff;padding:56px 20px 70px;text-align:center;position:relative;overflow:hidden}
-.hero h1{font-size:clamp(44px,10vw,96px);margin:0;line-height:.9;letter-spacing:-2px;text-transform:uppercase}
-.hero p{font-size:20px;font-weight:700}.badge{display:inline-block;background:#111;color:#fff;padding:8px 16px;border-radius:999px;font-weight:800}
-.btn{display:inline-block;background:#111;color:#fff;padding:16px 28px;border-radius:999px;text-decoration:none;font-weight:900;font-size:18px}
-.wrap{max-width:1100px;margin:-34px auto 60px;padding:0 16px;position:relative}
-.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:20px 0}
-.filters button{border:0;padding:12px 18px;border-radius:999px;font-weight:800;cursor:pointer;background:#fff;box-shadow:0 4px 16px #0002}
-.filters button.on{background:#ff5a00;color:#fff}
-input{width:100%;padding:16px;border-radius:16px;border:2px solid #fed7aa;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-top:20px}
-.card{background:#fff;border-radius:24px;padding:22px;box-shadow:0 10px 30px #0001;display:flex;flex-direction:column;gap:8px}
-.tag{align-self:flex-start;background:#ffedd5;color:#c2410c;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:900;text-transform:uppercase}
-.card h3{margin:0;font-size:21px;line-height:1.15}.price{font-size:30px;font-weight:950;color:#ea580c}
-.card a{margin-top:auto;background:#ff5a00;color:#fff;text-align:center;padding:14px;border-radius:14px;text-decoration:none;font-weight:900}
-.note{text-align:center;color:#78716c;font-size:14px;margin:28px}
-footer{background:#111;color:#fff;text-align:center;padding:34px 16px}footer a{color:#ffb300;font-weight:800}
-</style></head><body>
-<header class="hero"><span class="badge">🛍️ ACHADINHOS TODOS OS DIAS</span><h1>Achadi<br>nhose</h1><p>Casa • Moda • E-books • Sistemas<br>Toque no produto e compre direto, sem copiar link.</p><a class="btn" href="https://linktr.ee/pedrovictorfreitassoares">VER TODOS OS LINKS →</a></header>
-<main class="wrap"><input id="q" placeholder="🔎 Buscar achadinho... ex: air fryer, lençol, conjunto">
-<div class="filters" id="f"></div><section class="grid" id="grid"></section>
-<p class="note">Preços podem mudar na loja. Links de afiliado: você não paga nada a mais e ajuda o Achadinhose. 💛</p></main>
-<footer><b>Achadinhose</b> • <a href="https://www.instagram.com/achadinhose._/">Instagram</a> • <a href="https://br.pinterest.com/pedrovictorfreitassoares/">Pinterest</a> • <a href="https://linktr.ee/pedrovictorfreitassoares">Linktree</a></footer>
+:root{--bg:#140826;--pink:#ff2e88;--orange:#ff7a00;--yellow:#ffd60a;--lime:#b6ff2e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+.font-display{font-family:Anton,sans-serif;letter-spacing:.02em}
+.grad{background:linear-gradient(92deg,var(--yellow),var(--orange) 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stroke{-webkit-text-stroke:2px #fff;color:transparent}
+.glass{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px)}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
+.marquee{display:flex;gap:2.5rem;width:max-content;animation:slide 22s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+.card{transition:transform .35s,box-shadow .35s}.card:hover{transform:translateY(-8px) rotate(-.5deg);box-shadow:0 24px 60px rgba(255,46,136,.35)}
+.card img{transition:transform .6s}.card:hover img{transform:scale(1.08)}
+.chip.on{background:linear-gradient(92deg,var(--orange),var(--pink));color:#fff;border-color:transparent}
+.swiper-slide{height:auto}
+@media (prefers-reduced-motion:reduce){.marquee{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="fixed top-0 left-0 h-1 z-50 bg-gradient-to-r from-[#ffd60a] via-[#ff7a00] to-[#ff2e88]" id="progress" style="width:0"></div>
+
+<header class="sticky top-0 z-40 glass">
+ <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+  <a href="#" class="flex items-center gap-2 font-black text-lg"><span class="w-10 h-10 grid place-items-center rounded-2xl bg-gradient-to-br from-[#ff7a00] to-[#ff2e88] text-xl">🛍️</span>ACHADIN<span class="text-[#ffd60a]">HOSE</span></a>
+  <nav class="hidden md:flex gap-6 font-bold text-sm"><a href="#top">Top achados</a><a href="#vitrine">Vitrine</a><a href="#como">Como funciona</a></nav>
+  <a class="bg-[#ffd60a] text-black font-black px-4 py-2 rounded-full text-sm" href="https://linktr.ee/pedrovictorfreitassoares" target="_blank" rel="noopener">Todos os links →</a>
+ </div>
+</header>
+
+<section class="relative overflow-hidden">
+ <div class="blob w-96 h-96 bg-[#ff2e88] -top-20 -left-20"></div><div class="blob w-96 h-96 bg-[#ff7a00] top-40 right-0"></div>
+ <div class="max-w-7xl mx-auto px-4 pt-14 pb-10 grid lg:grid-cols-2 gap-10 items-center relative">
+  <div id="heroText">
+   <span class="inline-flex items-center gap-2 glass rounded-full px-4 py-2 font-extrabold text-sm"><i data-lucide="flame" class="w-4 h-4 text-[#ffd60a]"></i> ACHADINHOS TODOS OS DIAS</span>
+   <h1 class="font-display uppercase leading-[.88] mt-5 text-[clamp(58px,11vw,132px)]">Achou.<br><span class="grad">Tocou.</span><br><span class="stroke">Comprou.</span></h1>
+   <p class="text-lg md:text-xl text-white/80 font-semibold mt-5 max-w-xl">Casa, moda, e-books e sistemas escolhidos a dedo. Sem copiar link, sem enrolação: um toque e você cai direto no produto.</p>
+   <div class="flex flex-wrap gap-3 mt-7">
+    <a href="#vitrine" class="bg-gradient-to-r from-[#ff7a00] to-[#ff2e88] font-black px-7 py-4 rounded-full text-lg shadow-2xl shadow-pink-600/40">Ver a vitrine ↓</a>
+    <a href="#top" class="glass font-black px-7 py-4 rounded-full text-lg">Top achados</a>
+   </div>
+   <div class="grid grid-cols-3 gap-3 mt-9 max-w-lg text-center">
+    <div class="glass rounded-3xl p-4"><div class="font-display text-3xl text-[#ffd60a]"><span data-count="19">0</span></div><div class="text-xs font-bold text-white/70">PRODUTOS</div></div>
+    <div class="glass rounded-3xl p-4"><div class="font-display text-3xl text-[#ff2e88]"><span data-count="4">0</span></div><div class="text-xs font-bold text-white/70">CATEGORIAS</div></div>
+    <div class="glass rounded-3xl p-4"><div class="font-display text-3xl text-[#b6ff2e]">1</div><div class="text-xs font-bold text-white/70">TOQUE SÓ</div></div>
+   </div>
+  </div>
+  <div class="relative" id="heroPhoto">
+   <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=1100&q=80&auto=format&fit=crop" alt="Compras e ofertas" class="rounded-[2.5rem] w-full h-[520px] object-cover rotate-2 border-4 border-white/20 shadow-2xl">
+   <div class="absolute -left-3 top-8 bg-[#ffd60a] text-black font-black px-4 py-3 rounded-2xl -rotate-6 shadow-xl">a partir de<br><span class="font-display text-3xl">R$ 10,00</span></div>
+   <div class="absolute -right-2 bottom-10 bg-white text-black font-black px-4 py-3 rounded-2xl rotate-3 shadow-xl">clique direto ✅<br><span class="text-sm font-bold text-black/60">sem copiar e colar</span></div>
+  </div>
+ </div>
+ <div class="bg-gradient-to-r from-[#ff7a00] to-[#ff2e88] py-3 overflow-hidden -rotate-1 scale-105">
+  <div class="marquee font-display uppercase text-2xl whitespace-nowrap">
+   <span>Shopee Casa ✦ Shein Moda ✦ E-books ✦ Sistemas ✦ Oferta todo dia ✦&nbsp;</span><span>Shopee Casa ✦ Shein Moda ✦ E-books ✦ Sistemas ✦ Oferta todo dia ✦&nbsp;</span>
+  </div>
+ </div>
+</section>
+
+<section id="top" class="max-w-7xl mx-auto px-4 pt-16">
+ <div class="flex items-end justify-between gap-4 flex-wrap">
+  <h2 class="font-display uppercase text-[clamp(38px,7vw,72px)] leading-none">Top <span class="grad">achados</span></h2>
+  <p class="font-bold text-white/70">Arraste pro lado →</p>
+ </div>
+ <div class="swiper mt-7 pb-12"><div class="swiper-wrapper" id="topSlides"></div><div class="swiper-pagination"></div></div>
+</section>
+
+<main id="vitrine" class="max-w-7xl mx-auto px-4 pb-20">
+ <h2 class="font-display uppercase text-[clamp(38px,7vw,72px)] leading-none">Vitrine <span class="stroke">completa</span></h2>
+ <div class="glass rounded-[2rem] p-4 md:p-6 mt-7 sticky top-20 z-30">
+  <label class="flex items-center gap-3 bg-white text-black rounded-full px-5 py-4">
+   <i data-lucide="search" class="w-5 h-5 shrink-0"></i>
+   <input id="q" class="w-full outline-none font-bold text-base md:text-lg" placeholder="Buscar achadinho... ex: air fryer, lençol, conjunto">
+  </label>
+  <div id="filters" class="flex gap-2 flex-wrap mt-4"></div>
+ </div>
+ <section id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 mt-8"></section>
+ <p class="text-center text-white/60 font-semibold mt-10">Preços podem mudar na loja. Links de afiliado: você não paga nada a mais e ajuda o Achadinhose. 💛</p>
+</main>
+
+<section id="como" class="bg-white text-black rounded-t-[3rem]">
+ <div class="max-w-7xl mx-auto px-4 py-16 grid md:grid-cols-3 gap-5">
+  <div class="bg-[#fff1f7] rounded-[2rem] p-7"><i data-lucide="mouse-pointer-click" class="w-10 h-10 text-[#ff2e88]"></i><h3 class="font-display uppercase text-3xl mt-4">1. Toque</h3><p class="font-semibold text-black/70 mt-2">Escolha o achadinho e toque em “Ver o produto”.</p></div>
+  <div class="bg-[#fff7e0] rounded-[2rem] p-7"><i data-lucide="store" class="w-10 h-10 text-[#ff7a00]"></i><h3 class="font-display uppercase text-3xl mt-4">2. Loja oficial</h3><p class="font-semibold text-black/70 mt-2">Você compra direto na Shopee, Shein ou Cakto, com a segurança da loja.</p></div>
+  <div class="bg-[#efffdc] rounded-[2rem] p-7"><i data-lucide="package-check" class="w-10 h-10 text-green-600"></i><h3 class="font-display uppercase text-3xl mt-4">3. Receba</h3><p class="font-semibold text-black/70 mt-2">A loja envia pra você. O Achadinhose só indica o que vale a pena.</p></div>
+ </div>
+ <footer class="bg-black text-white">
+  <div class="max-w-7xl mx-auto px-4 py-12 flex flex-col md:flex-row gap-6 items-center justify-between">
+   <div class="font-display uppercase text-4xl">Achadin<span class="text-[#ffd60a]">hose</span></div>
+   <div class="flex gap-3 flex-wrap justify-center font-black">
+    <a class="glass px-5 py-3 rounded-full" href="https://www.instagram.com/achadinhose._/" target="_blank" rel="noopener">Instagram</a>
+    <a class="glass px-5 py-3 rounded-full" href="https://br.pinterest.com/pedrovictorfreitassoares/" target="_blank" rel="noopener">Pinterest</a>
+    <a class="glass px-5 py-3 rounded-full" href="https://linktr.ee/pedrovictorfreitassoares" target="_blank" rel="noopener">Linktree</a>
+    <a class="glass px-5 py-3 rounded-full" href="https://pedrovictorfreitassoares-code.github.io/site-esportes/" target="_blank" rel="noopener">⚽ Esporte Total</a>
+   </div>
+  </div>
+ </footer>
+</section>
+
+<button id="toTop" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#ffd60a] text-black font-black shadow-2xl hidden" aria-label="Voltar ao topo">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 <script>
+const IMG=id=>`https://images.unsplash.com/${id}?w=800&q=80&auto=format&fit=crop`;
 const P=[
-["Shopee Casa","Kit Suportes Metal Banheiro","R$ 10,44","https://s.shopee.com.br/3B9lwpbAHb","Organize o banheiro sem furar parede"],
-["Shopee Casa","Jogo de Cama Lençol com Elástico","R$ 14,90","https://s.shopee.com.br/3LTC98aWwe","Cama arrumada em segundos"],
-["Shopee Casa","Fatiador de Legumes 16 em 1","R$ 29,99","https://s.shopee.com.br/3VmcLRZtbh","Corte rápido e prático na cozinha"],
-["Shopee Casa","Organizador Colmeia Gaveta","R$ 14,90","https://s.shopee.com.br/3g62XkZGGk","Gaveta organizada de verdade"],
-["Shopee Casa","Mini Processador Elétrico","R$ 22,99","https://s.shopee.com.br/3qPSk3Ycvn","Alho e tempero sem esforço"],
-["Shopee Casa","Kit Prateleiras Adesivas Banheiro","R$ 10,48","https://s.shopee.com.br/AAJWHd7jRk","Espaço extra sem obra"],
-["Shopee Casa","Formas Silicone Air Fryer","R$ 10,00","https://s.shopee.com.br/AUwMgF6Slq","Air fryer limpa, sem grudar"],
-["Shopee Casa","Tapete Banheiro Secagem Rápida","R$ 16,58","https://s.shopee.com.br/AKcwTw766p","Banheiro seco e bonito"],
-["Shopee Casa","Cortina Blackout 100%","Ver preço","https://s.shopee.com.br/9AR0gIdLAV","Quarto escuro de verdade"],
-["Shein Moda","Conjunto Praia Surfspeed","R$ 70,53","https://br.shein.com/Surfspeed-Men-s-Solid-Color-Short-Sleeve-Single-Breasted-Shirt-And-Drawstring-Waist-Shorts-Beach-Outfit-Holiday-p-423704502.html?url_from=GM73922306985&share_from=br","Look verão completo"],
-["Shein Moda","Conjunto Verão Genlund","R$ 82,29","https://br.shein.com/Genlund-Men-s-Shirt-And-Shorts-Summer-Outfit-Fashion-Suitable-For-Summer-Clothing-Set-For-Men-Cozy-Outfits-Holiday-Formal-p-84706636.html?url_from=GM73922306985&share_from=br","Camisa + short estiloso"],
-["Shein Moda","Conjunto Chicago 23","R$ 72,74","https://br.shein.com/Manfinity-Roghcode-Men-s-Retro-American-Street-Chicago-23-Graphic-V-Neck-Loose-Short-Sleeve-T-Shirt-And-Shorts-Set-p-430777327.html?url_from=GM73922306985&share_from=br","Streetwear retrô"],
-["E-books","Air Fryer Sem Erro — 60 Receitas","R$ 14,90","https://pay.cakto.com.br/utczaan_1476016","Receitas + tabela de tempos"],
-["E-books","Casa Prática em 21 Dias","R$ 19,90","https://pay.cakto.com.br/34rymap_1472698","Casa organizada passo a passo"],
-["E-books","Curso Profissional de Confeitaria","R$ 40,00","https://pay.cakto.com.br/8UBXAvr?affiliate=qiv4xmvz","Aprenda confeitaria do zero"],
-["E-books","+150 Receitas Geladinho Gourmet","R$ 47,00","https://pay.cakto.com.br/BsY2uiD?affiliate=WvjVCMXv","Receitas para vender"],
-["Sistemas","BarberPro — Agendamento Barbearia","R$ 297","https://pay.cakto.com.br/g6znzzh_1487460","Sistema pronto para seu salão"],
-["Sistemas","LojaFácil — Financeiro Loja Pequena","R$ 197","https://pay.cakto.com.br/3bv4yb9_1487476","Controle vendas e gastos"],
-["Sistemas","SaborDigital — Cardápio WhatsApp","R$ 297","https://pay.cakto.com.br/8q68tvp_1487482","Cardápio digital com pedido no WhatsApp"],
+["Shopee Casa","Kit Suportes Metal Banheiro","R$ 10,44","https://s.shopee.com.br/3B9lwpbAHb","Organize o banheiro sem furar parede","photo-1620626011761-996317b8d101"],
+["Shopee Casa","Jogo de Cama Lençol com Elástico","R$ 14,90","https://s.shopee.com.br/3LTC98aWwe","Cama arrumada em segundos","photo-1522771739844-6a9f6d5f14af"],
+["Shopee Casa","Fatiador de Legumes 16 em 1","R$ 29,99","https://s.shopee.com.br/3VmcLRZtbh","Corte rápido e prático na cozinha","photo-1556911220-bff31c812dba"],
+["Shopee Casa","Organizador Colmeia Gaveta","R$ 14,90","https://s.shopee.com.br/3g62XkZGGk","Gaveta organizada de verdade","photo-1556228453-efd6c1ff04f6"],
+["Shopee Casa","Mini Processador Elétrico","R$ 22,99","https://s.shopee.com.br/3qPSk3Ycvn","Alho e tempero sem esforço","photo-1574269909862-7e1d70bb8078"],
+["Shopee Casa","Kit Prateleiras Adesivas Banheiro","R$ 10,48","https://s.shopee.com.br/AAJWHd7jRk","Espaço extra sem obra","photo-1584622650111-993a426fbf0a"],
+["Shopee Casa","Formas Silicone Air Fryer","R$ 10,00","https://s.shopee.com.br/AUwMgF6Slq","Air fryer limpa, sem grudar","photo-1626074353765-517a681e40be"],
+["Shopee Casa","Tapete Banheiro Secagem Rápida","R$ 16,58","https://s.shopee.com.br/AKcwTw766p","Banheiro seco e bonito","photo-1620626011761-996317b8d101"],
+["Shopee Casa","Cortina Blackout 100%","Ver preço","https://s.shopee.com.br/9AR0gIdLAV","Quarto escuro de verdade","photo-1513694203232-719a280e022f"],
+["Shein Moda","Conjunto Praia Surfspeed","R$ 70,53","https://br.shein.com/Surfspeed-Men-s-Solid-Color-Short-Sleeve-Single-Breasted-Shirt-And-Drawstring-Waist-Shorts-Beach-Outfit-Holiday-p-423704502.html?url_from=GM73922306985&share_from=br","Look verão completo","photo-1523381210434-271e8be1f52b"],
+["Shein Moda","Conjunto Verão Genlund","R$ 82,29","https://br.shein.com/Genlund-Men-s-Shirt-And-Shorts-Summer-Outfit-Fashion-Suitable-For-Summer-Clothing-Set-For-Men-Cozy-Outfits-Holiday-Formal-p-84706636.html?url_from=GM73922306985&share_from=br","Camisa + short estiloso","photo-1445205170230-053b83016050"],
+["Shein Moda","Conjunto Chicago 23","R$ 72,74","https://br.shein.com/Manfinity-Roghcode-Men-s-Retro-American-Street-Chicago-23-Graphic-V-Neck-Loose-Short-Sleeve-T-Shirt-And-Shorts-Set-p-430777327.html?url_from=GM73922306985&share_from=br","Streetwear retrô","photo-1441986300917-64674bd600d8"],
+["E-books","Air Fryer Sem Erro — 60 Receitas","R$ 14,90","https://pay.cakto.com.br/utczaan_1476016","Receitas + tabela de tempos","photo-1556910103-1c02745aae4d"],
+["E-books","Casa Prática em 21 Dias","R$ 19,90","https://pay.cakto.com.br/34rymap_1472698","Casa organizada passo a passo","photo-1519710164239-da123dc03ef4"],
+["E-books","Curso Profissional de Confeitaria","R$ 40,00","https://pay.cakto.com.br/8UBXAvr?affiliate=qiv4xmvz","Aprenda confeitaria do zero","photo-1481627834876-b7833e8f5570"],
+["E-books","+150 Receitas Geladinho Gourmet","R$ 47,00","https://pay.cakto.com.br/BsY2uiD?affiliate=WvjVCMXv","Receitas para vender","photo-1563805042-7684c019e1cb"],
+["Sistemas","BarberPro — Agendamento Barbearia","R$ 297","https://pay.cakto.com.br/g6znzzh_1487460","Sistema pronto para seu salão","photo-1503951914875-452162b0f3f1"],
+["Sistemas","LojaFácil — Financeiro Loja Pequena","R$ 197","https://pay.cakto.com.br/3bv4yb9_1487476","Controle vendas e gastos","photo-1441984904996-e0b6ba687e04"],
+["Sistemas","SaborDigital — Cardápio WhatsApp","R$ 297","https://pay.cakto.com.br/8q68tvp_1487482","Cardápio digital com pedido no WhatsApp","photo-1517248135467-4c7edcad34c4"]
 ];
-let cat="Tudo";const cats=["Tudo",...new Set(P.map(p=>p[0]))];
-f.innerHTML=cats.map(c=>`<button onclick="setCat('${c}',this)" class="${c=='Tudo'?'on':''}">${c}</button>`).join("");
-function setCat(c,el){cat=c;document.querySelectorAll('#f button').forEach(b=>b.classList.remove('on'));el.classList.add('on');draw()}
-function draw(){const s=q.value.toLowerCase();grid.innerHTML=P.filter(p=>(cat=="Tudo"||p[0]==cat)&&(p[1]+p[4]).toLowerCase().includes(s)).map(p=>`<article class="card"><span class="tag">${p[0]}</span><h3>${p[1]}</h3><div>${p[4]}</div><div class="price">${p[2]}</div><a href="${p[3]}" target="_blank" rel="noopener sponsored">VER O PRODUTO →</a></article>`).join("")||"<p>Nenhum achadinho encontrado.</p>"}
-q.oninput=draw;draw();
-</script></body></html>
+const cardHTML=(p,i,big)=>`
+<article class="card glass rounded-[2rem] overflow-hidden flex flex-col h-full reveal">
+ <div class="relative overflow-hidden"><img loading="lazy" src="${IMG(p[5])}" alt="${p[1]}" class="w-full ${big?'h-64':'h-48'} object-cover">
+ <span class="absolute top-3 left-3 bg-black/80 text-[#ffd60a] text-xs font-black px-3 py-1.5 rounded-full uppercase">${p[0]}</span>
+ <span class="absolute bottom-3 right-3 bg-[#ffd60a] text-black font-display text-2xl px-3 py-1 rounded-xl -rotate-2">${p[2]}</span></div>
+ <div class="p-5 flex flex-col gap-2 grow"><h3 class="font-black text-xl leading-tight">${p[1]}</h3>
+ <p class="text-white/70 font-semibold">${p[4]}</p>
+ <a href="${p[3]}" target="_blank" rel="noopener sponsored" class="mt-auto pt-2"><span class="block text-center bg-gradient-to-r from-[#ff7a00] to-[#ff2e88] font-black py-3.5 rounded-full">VER O PRODUTO →</span></a></div>
+</article>`;
+document.getElementById('topSlides').innerHTML=[12,1,9,16,2,13].map(i=>`<div class="swiper-slide">${cardHTML(P[i],i,true)}</div>`).join('');
+let cat='Tudo';const cats=['Tudo',...new Set(P.map(p=>p[0]))];
+const filters=document.getElementById('filters'),grid=document.getElementById('grid'),q=document.getElementById('q');
+filters.innerHTML=cats.map(c=>`<button data-cat="${c}" class="chip ${c==='Tudo'?'on':''} glass font-black px-5 py-2.5 rounded-full">${c}</button>`).join('');
+filters.addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=b.dataset.cat;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));draw()});
+function draw(){const s=q.value.toLowerCase().trim();
+ const list=P.filter(p=>(cat==='Tudo'||p[0]===cat)&&(p[1]+' '+p[4]+' '+p[0]).toLowerCase().includes(s));
+ grid.innerHTML=list.map((p,i)=>cardHTML(p,i,false)).join('')||'<p class="font-bold text-white/70 col-span-full text-center py-10">Nenhum achadinho encontrado. Tente outra palavra.</p>';
+ if(window.gsap&&!matchMedia('(prefers-reduced-motion: reduce)').matches)gsap.from('#grid .card',{y:36,opacity:0,duration:.55,stagger:.05,ease:'power3.out',clearProps:'all'});
+}
+q.addEventListener('input',draw);draw();
+new Swiper('.swiper',{slidesPerView:1.15,spaceBetween:18,pagination:{el:'.swiper-pagination',clickable:true},breakpoints:{640:{slidesPerView:2.2},1024:{slidesPerView:3.2}}});
+lucide.createIcons();
+addEventListener('scroll',()=>{const h=document.documentElement;progress.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';toTop.classList.toggle('hidden',h.scrollTop<700)},{passive:true});
+toTop.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+if(window.gsap&&!matchMedia('(prefers-reduced-motion: reduce)').matches){gsap.registerPlugin(ScrollTrigger);
+ gsap.from('#heroText > *',{y:44,opacity:0,duration:.8,stagger:.1,ease:'power3.out'});
+ gsap.from('#heroPhoto',{x:70,opacity:0,rotate:4,duration:1,ease:'power3.out'});
+ gsap.to('#heroPhoto img',{yPercent:6,ease:'none',scrollTrigger:{trigger:'#heroPhoto',start:'top bottom',end:'bottom top',scrub:true}});
+ document.querySelectorAll('[data-count]').forEach(el=>gsap.to(el,{innerText:+el.dataset.count,duration:1.4,snap:{innerText:1},ease:'power2.out'}));
+}
+</script>
+</body></html>
