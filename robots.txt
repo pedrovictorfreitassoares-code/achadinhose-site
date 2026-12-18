@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pedrovictorfreitassoares-code.github.io/achadinhose-site/sitemap.xml
