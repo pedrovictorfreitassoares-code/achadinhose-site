@@ -1,0 +1,54 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achadinhose — Achados que valem a pena</title><meta name="description" content="Achadinhos de casa, moda Shein, e-books e sistemas. Toque e compre direto.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#fff7ed;color:#1c1917}
+.hero{background:linear-gradient(135deg,#ff5a00,#ff8a00 55%,#ffb300);color:#fff;padding:56px 20px 70px;text-align:center;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(44px,10vw,96px);margin:0;line-height:.9;letter-spacing:-2px;text-transform:uppercase}
+.hero p{font-size:20px;font-weight:700}.badge{display:inline-block;background:#111;color:#fff;padding:8px 16px;border-radius:999px;font-weight:800}
+.btn{display:inline-block;background:#111;color:#fff;padding:16px 28px;border-radius:999px;text-decoration:none;font-weight:900;font-size:18px}
+.wrap{max-width:1100px;margin:-34px auto 60px;padding:0 16px;position:relative}
+.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:20px 0}
+.filters button{border:0;padding:12px 18px;border-radius:999px;font-weight:800;cursor:pointer;background:#fff;box-shadow:0 4px 16px #0002}
+.filters button.on{background:#ff5a00;color:#fff}
+input{width:100%;padding:16px;border-radius:16px;border:2px solid #fed7aa;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-top:20px}
+.card{background:#fff;border-radius:24px;padding:22px;box-shadow:0 10px 30px #0001;display:flex;flex-direction:column;gap:8px}
+.tag{align-self:flex-start;background:#ffedd5;color:#c2410c;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:900;text-transform:uppercase}
+.card h3{margin:0;font-size:21px;line-height:1.15}.price{font-size:30px;font-weight:950;color:#ea580c}
+.card a{margin-top:auto;background:#ff5a00;color:#fff;text-align:center;padding:14px;border-radius:14px;text-decoration:none;font-weight:900}
+.note{text-align:center;color:#78716c;font-size:14px;margin:28px}
+footer{background:#111;color:#fff;text-align:center;padding:34px 16px}footer a{color:#ffb300;font-weight:800}
+</style></head><body>
+<header class="hero"><span class="badge">🛍️ ACHADINHOS TODOS OS DIAS</span><h1>Achadi<br>nhose</h1><p>Casa • Moda • E-books • Sistemas<br>Toque no produto e compre direto, sem copiar link.</p><a class="btn" href="https://linktr.ee/pedrovictorfreitassoares">VER TODOS OS LINKS →</a></header>
+<main class="wrap"><input id="q" placeholder="🔎 Buscar achadinho... ex: air fryer, lençol, conjunto">
+<div class="filters" id="f"></div><section class="grid" id="grid"></section>
+<p class="note">Preços podem mudar na loja. Links de afiliado: você não paga nada a mais e ajuda o Achadinhose. 💛</p></main>
+<footer><b>Achadinhose</b> • <a href="https://www.instagram.com/achadinhose._/">Instagram</a> • <a href="https://br.pinterest.com/pedrovictorfreitassoares/">Pinterest</a> • <a href="https://linktr.ee/pedrovictorfreitassoares">Linktree</a></footer>
+<script>
+const P=[
+["Shopee Casa","Kit Suportes Metal Banheiro","R$ 10,44","https://s.shopee.com.br/3B9lwpbAHb","Organize o banheiro sem furar parede"],
+["Shopee Casa","Jogo de Cama Lençol com Elástico","R$ 14,90","https://s.shopee.com.br/3LTC98aWwe","Cama arrumada em segundos"],
+["Shopee Casa","Fatiador de Legumes 16 em 1","R$ 29,99","https://s.shopee.com.br/3VmcLRZtbh","Corte rápido e prático na cozinha"],
+["Shopee Casa","Organizador Colmeia Gaveta","R$ 14,90","https://s.shopee.com.br/3g62XkZGGk","Gaveta organizada de verdade"],
+["Shopee Casa","Mini Processador Elétrico","R$ 22,99","https://s.shopee.com.br/3qPSk3Ycvn","Alho e tempero sem esforço"],
+["Shopee Casa","Kit Prateleiras Adesivas Banheiro","R$ 10,48","https://s.shopee.com.br/AAJWHd7jRk","Espaço extra sem obra"],
+["Shopee Casa","Formas Silicone Air Fryer","R$ 10,00","https://s.shopee.com.br/AUwMgF6Slq","Air fryer limpa, sem grudar"],
+["Shopee Casa","Tapete Banheiro Secagem Rápida","R$ 16,58","https://s.shopee.com.br/AKcwTw766p","Banheiro seco e bonito"],
+["Shopee Casa","Cortina Blackout 100%","Ver preço","https://s.shopee.com.br/9AR0gIdLAV","Quarto escuro de verdade"],
+["Shein Moda","Conjunto Praia Surfspeed","R$ 70,53","https://br.shein.com/Surfspeed-Men-s-Solid-Color-Short-Sleeve-Single-Breasted-Shirt-And-Drawstring-Waist-Shorts-Beach-Outfit-Holiday-p-423704502.html?url_from=GM73922306985&share_from=br","Look verão completo"],
+["Shein Moda","Conjunto Verão Genlund","R$ 82,29","https://br.shein.com/Genlund-Men-s-Shirt-And-Shorts-Summer-Outfit-Fashion-Suitable-For-Summer-Clothing-Set-For-Men-Cozy-Outfits-Holiday-Formal-p-84706636.html?url_from=GM73922306985&share_from=br","Camisa + short estiloso"],
+["Shein Moda","Conjunto Chicago 23","R$ 72,74","https://br.shein.com/Manfinity-Roghcode-Men-s-Retro-American-Street-Chicago-23-Graphic-V-Neck-Loose-Short-Sleeve-T-Shirt-And-Shorts-Set-p-430777327.html?url_from=GM73922306985&share_from=br","Streetwear retrô"],
+["E-books","Air Fryer Sem Erro — 60 Receitas","R$ 14,90","https://pay.cakto.com.br/utczaan_1476016","Receitas + tabela de tempos"],
+["E-books","Casa Prática em 21 Dias","R$ 19,90","https://pay.cakto.com.br/34rymap_1472698","Casa organizada passo a passo"],
+["E-books","Curso Profissional de Confeitaria","R$ 40,00","https://pay.cakto.com.br/8UBXAvr?affiliate=qiv4xmvz","Aprenda confeitaria do zero"],
+["E-books","+150 Receitas Geladinho Gourmet","R$ 47,00","https://pay.cakto.com.br/BsY2uiD?affiliate=WvjVCMXv","Receitas para vender"],
+["Sistemas","BarberPro — Agendamento Barbearia","R$ 297","https://pay.cakto.com.br/g6znzzh_1487460","Sistema pronto para seu salão"],
+["Sistemas","LojaFácil — Financeiro Loja Pequena","R$ 197","https://pay.cakto.com.br/3bv4yb9_1487476","Controle vendas e gastos"],
+["Sistemas","SaborDigital — Cardápio WhatsApp","R$ 297","https://pay.cakto.com.br/8q68tvp_1487482","Cardápio digital com pedido no WhatsApp"],
+];
+let cat="Tudo";const cats=["Tudo",...new Set(P.map(p=>p[0]))];
+f.innerHTML=cats.map(c=>`<button onclick="setCat('${c}',this)" class="${c=='Tudo'?'on':''}">${c}</button>`).join("");
+function setCat(c,el){cat=c;document.querySelectorAll('#f button').forEach(b=>b.classList.remove('on'));el.classList.add('on');draw()}
+function draw(){const s=q.value.toLowerCase();grid.innerHTML=P.filter(p=>(cat=="Tudo"||p[0]==cat)&&(p[1]+p[4]).toLowerCase().includes(s)).map(p=>`<article class="card"><span class="tag">${p[0]}</span><h3>${p[1]}</h3><div>${p[4]}</div><div class="price">${p[2]}</div><a href="${p[3]}" target="_blank" rel="noopener sponsored">VER O PRODUTO →</a></article>`).join("")||"<p>Nenhum achadinho encontrado.</p>"}
+q.oninput=draw;draw();
+</script></body></html>
