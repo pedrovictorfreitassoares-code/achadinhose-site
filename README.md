@@ -13,3 +13,19 @@ Publicar grátis: GitHub Pages repo `achadinhose-site` (precisa browser logado G
 8. WhatsApp/grupos só com consentimento, ajudar antes de link.
 9. Medir toda semana: cliques por produto/rede, manter vencedores.
 Fontes: divulganinja.com.br/blog/como-vender-shopee-instagram, savingcreditcards.com/afiliado-na-shopee, cakto.com.br/blog/o-que-e-low-ticket
+
+## Google AdSense e tráfego (18/12/2026)
+
+Feito no site:
+- `privacidade.html`: cookies, publicidade do Google/AdSense, afiliados e LGPD.
+- `sobre.html`: sobre, critérios de seleção, transparência e contato.
+- `guia-compras.html`: conteúdo editorial original para busca orgânica, com dados estruturados de artigo.
+- `robots.txt` + `sitemap.xml` atualizados com todas as páginas.
+- Rodapé da home ligando guia, sobre e privacidade, com divulgação de afiliados.
+
+Pendente — precisa do dono da conta:
+1. No AdSense, adicionar o site e copiar o código de verificação/anúncios (contém o ID `ca-pub-...`). Sem esse ID não é possível inserir o script nem criar `ads.txt` válido — não inventar ID.
+2. Criar `ads.txt` na raiz com a linha que o AdSense fornecer (`google.com, pub-..., DIRECT, f08c47fec0942fa0`).
+3. No Search Console, enviar `sitemap.xml` e pedir indexação da home e do guia.
+4. Publicar conteúdo novo com regularidade (guias/comparativos originais), divulgar no Pinterest/Instagram/Shorts e medir cliques semanalmente.
+5. Atenção: site só com vitrine de afiliados pode ser recusado por "conteúdo de baixo valor"; manter guias originais e páginas institucionais atualizados.
